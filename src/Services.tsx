@@ -1,5 +1,4 @@
-// src/Services.tsx
-import React, { FC } from "react";
+import type { FC } from "react";
 import "./Services.css";
 
 const Services: FC = () => {
